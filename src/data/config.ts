@@ -11,26 +11,19 @@ export const config: Config = {
   // the default) or a minimum to reach ('reach'). Only たんぱく質・食物繊維 are
   // 目標型; everything else is 上限型. Drives the good/bad colouring everywhere.
   //
-  // エネルギー2,000kcal(基礎代謝を下回らない下限)と、トレーナーのご提案プランのPFC
-  // (たんぱく質126g/脂質37g/炭水化物210g)は固定値。ここは動かさない。
-  // 提案に値が無い成分(飽和脂肪酸・糖質・食物繊維・食塩・アルコール)は、提案の食事
-  // (脂質37g・炭水化物210g)で日々ムリなく届く"実現可能な範囲"の標準値に置く。攻めた
-  // 健康目標ではなく、現実に運用できる水準を優先する。
-  //  - 飽和脂肪酸 14g: 脂質37gの現実的な内訳(約4割)に収まる上限の目安。
-  //  - 糖質 189g: 炭水化物210−食物繊維21(データ全体で一貫する導出規則)。
-  //  - 食物繊維 21g: 成人男性の標準的な摂取目安。届く範囲の到達目標(目標型)。
-  //  - 食塩 7g: 無理なく達成しうるライン(一般目安7.5gよりやや控えめ程度)。
-  //  - アルコール 20g: 飲む日の上限目安(節度ある適度な飲酒)。
-  // 本人: 男性29歳・170cm・76kg・BMI26.2・目標73kg・運動週1、消費2,101kcal/日。
-  // 体重・期間の管理は本アプリの責務外(食事記録に専念)。医療助言ではない編集可能な
-  // 既定値で、実際に続けられるかを見て随時調整すること。
+  // 2026-12-09更新: トレーナーの目標設定シート「お客様プラン」が基準。
+  // 男性30歳・170cm・78kg・運動週2〜3回、基礎代謝1,784kcal、消費2,453kcal/日。
+  // 目標76kg(-2kg)を60日、摂取2,165kcal/日、たんぱく質162g/脂質48g/炭水化物271g。
+  // 直近1か月の目標体重は77.2kg。
+  // 提案に値が無い成分(飽和脂肪酸・糖質・食物繊維・食塩・アルコール)は従来値を維持する。
+  // 糖質250gは炭水化物271−食物繊維21の導出。
   nutrients: [
-    { key: 'energy_kcal', label: 'エネルギー', unit: 'kcal', required: true, target: 2000 },
-    { key: 'protein_g', label: 'たんぱく質', unit: 'g', required: true, target: 126, goal: 'reach' },
-    { key: 'fat_g', label: '脂質', unit: 'g', required: true, target: 37 },
+    { key: 'energy_kcal', label: 'エネルギー', unit: 'kcal', required: true, target: 2165 },
+    { key: 'protein_g', label: 'たんぱく質', unit: 'g', required: true, target: 162, goal: 'reach' },
+    { key: 'fat_g', label: '脂質', unit: 'g', required: true, target: 48 },
     { key: 'saturated_fat_g', label: '飽和脂肪酸', unit: 'g', required: true, target: 14 },
-    { key: 'carbohydrate_g', label: '炭水化物', unit: 'g', required: true, target: 210 },
-    { key: 'sugar_g', label: '糖質', unit: 'g', required: true, target: 189 },
+    { key: 'carbohydrate_g', label: '炭水化物', unit: 'g', required: true, target: 271 },
+    { key: 'sugar_g', label: '糖質', unit: 'g', required: true, target: 250 },
     { key: 'fiber_g', label: '食物繊維', unit: 'g', required: true, target: 21, goal: 'reach' },
     { key: 'salt_g', label: '食塩相当量', unit: 'g', required: true, target: 7 },
     // Only present when the meal contained alcohol; not required.
