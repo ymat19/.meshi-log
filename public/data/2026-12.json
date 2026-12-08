@@ -184,5 +184,84 @@
     ],
     "estimated": true,
     "schemaVersion": 1
+  },
+  {
+    "id": "2026-12-09T08:00:00+09:00-breakfast",
+    "datetime": "2026-12-09T08:00:00+09:00",
+    "type": "breakfast",
+    "photos": [],
+    "items": [
+      {
+        "name": "ご飯（220g）",
+        "nutrition": {
+          "energy_kcal": 343.2,
+          "protein_g": 5.5,
+          "fat_g": 0.66,
+          "saturated_fat_g": 0.22,
+          "carbohydrate_g": 81.6,
+          "sugar_g": 78.3,
+          "fiber_g": 3.3,
+          "salt_g": 0
+        }
+      },
+      {
+        "name": "ツナ缶 1缶（70g）",
+        "nutrition": {
+          "energy_kcal": 70,
+          "protein_g": 14,
+          "fat_g": 0.7,
+          "saturated_fat_g": 0.2,
+          "carbohydrate_g": 0.5,
+          "sugar_g": 0.5,
+          "fiber_g": 0,
+          "salt_g": 0.7
+        }
+      },
+      {
+        "name": "卵焼き 1個",
+        "nutrition": {
+          "energy_kcal": 80,
+          "protein_g": 6,
+          "fat_g": 5.5,
+          "saturated_fat_g": 1.7,
+          "carbohydrate_g": 1,
+          "sugar_g": 0.5,
+          "fiber_g": 0,
+          "salt_g": 0.3
+        }
+      },
+      {
+        "name": "フリーズドライ味噌汁 1食",
+        "nutrition": {
+          "energy_kcal": 33,
+          "protein_g": 2,
+          "fat_g": 0.99,
+          "saturated_fat_g": 0.16,
+          "carbohydrate_g": 4.1,
+          "sugar_g": 3.1,
+          "fiber_g": 1,
+          "salt_g": 1.7
+        }
+      },
+      {
+        "name": "R-1ヨーグルト 1個",
+        "nutrition": {
+          "energy_kcal": 65,
+          "protein_g": 3.4,
+          "fat_g": 1.9,
+          "saturated_fat_g": 1.2,
+          "carbohydrate_g": 6.9,
+          "sugar_g": 6.5,
+          "fiber_g": 0,
+          "salt_g": 0.1
+        }
+      }
+    ],
+    "memo": "写真なし。本人申告「朝食べた ご飯220 ザバスじゃなくてR1ヨーグルト」、ツナ缶1缶・卵焼き1個・フリーズドライみそ汁は案通りと確認。時刻は過去の朝食で最多の08:00。糖質＝炭水化物−食物繊維。",
+    "tags": [
+      "自炊"
+    ],
+    "estimated": true,
+    "schemaVersion": 1
   }
 ]
