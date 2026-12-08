@@ -91,5 +91,98 @@
     ],
     "estimated": true,
     "schemaVersion": 1
+  },
+  {
+    "id": "2026-12-08T19:00:00+09:00-dinner",
+    "datetime": "2026-12-08T19:00:00+09:00",
+    "type": "dinner",
+    "photos": [],
+    "items": [
+      {
+        "name": "かんぱち刺身（約100g）",
+        "nutrition": {
+          "energy_kcal": 119,
+          "protein_g": 21,
+          "fat_g": 4.2,
+          "saturated_fat_g": 1.1,
+          "carbohydrate_g": 0.1,
+          "sugar_g": 0.1,
+          "fiber_g": 0,
+          "salt_g": 0.1
+        }
+      },
+      {
+        "name": "ご飯（180g）",
+        "nutrition": {
+          "energy_kcal": 280.8,
+          "protein_g": 4.5,
+          "fat_g": 0.54,
+          "saturated_fat_g": 0.18,
+          "carbohydrate_g": 66.8,
+          "sugar_g": 64.1,
+          "fiber_g": 2.7,
+          "salt_g": 0
+        }
+      },
+      {
+        "name": "納豆 1パック（45g）",
+        "nutrition": {
+          "energy_kcal": 82.8,
+          "protein_g": 7.43,
+          "fat_g": 4.5,
+          "saturated_fat_g": 0.65,
+          "carbohydrate_g": 5.45,
+          "sugar_g": 1.18,
+          "fiber_g": 4.28,
+          "salt_g": 0
+        }
+      },
+      {
+        "name": "納豆の付属たれ（約6g）",
+        "nutrition": {
+          "energy_kcal": 5.88,
+          "protein_g": 0.27,
+          "fat_g": 0,
+          "saturated_fat_g": 0,
+          "carbohydrate_g": 1.2,
+          "sugar_g": 1.2,
+          "fiber_g": 0,
+          "salt_g": 0.59
+        }
+      },
+      {
+        "name": "フリーズドライ豚汁 1食",
+        "nutrition": {
+          "energy_kcal": 51,
+          "protein_g": 3,
+          "fat_g": 1.8,
+          "saturated_fat_g": 0.6,
+          "carbohydrate_g": 5.8,
+          "sugar_g": 4.8,
+          "fiber_g": 1,
+          "salt_g": 1.5
+        }
+      },
+      {
+        "name": "刺身用醤油（小さじ2程度）",
+        "nutrition": {
+          "energy_kcal": 6,
+          "protein_g": 0.5,
+          "fat_g": 0,
+          "saturated_fat_g": 0,
+          "carbohydrate_g": 0.8,
+          "sugar_g": 0.5,
+          "fiber_g": 0,
+          "salt_g": 1.6
+        }
+      }
+    ],
+    "memo": "写真なし。本人申告「昨晩はカンパチと豚汁と納豆と米を食べた」（2026-12-09申告）。ONIGO注文12F90で真あじお造りが欠品し、代替でかんぱちお造り（養殖）が届いたもの。かんぱちはグラム表記が確認できていないため約100gで推定し、日本食品標準成分表のかんぱち生100g＝119kcal・たんぱく質21.0g・脂質4.2gを使用。豚汁は購入したフリーズドライ豚汁1食として51kcal・たんぱく質3.0g・脂質1.8g・炭水化物5.8g・食塩1.5gで推定。ご飯は献立の180g、納豆は昼に残した1パック。時刻は推定19:00。糖質＝炭水化物−食物繊維。",
+    "tags": [
+      "自炊",
+      "刺身"
+    ],
+    "estimated": true,
+    "schemaVersion": 1
   }
 ]
