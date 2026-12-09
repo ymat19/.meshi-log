@@ -263,5 +263,32 @@
     ],
     "estimated": true,
     "schemaVersion": 1
+  },
+  {
+    "id": "2026-12-09T12:30:00+09:00-lunch",
+    "datetime": "2026-12-09T12:30:00+09:00",
+    "type": "lunch",
+    "photos": [],
+    "items": [
+      {
+        "name": "セブンプレミアム 特盛り濃厚G系まぜそば 1個（550g）",
+        "nutrition": {
+          "energy_kcal": 738,
+          "protein_g": 33,
+          "fat_g": 22.6,
+          "saturated_fat_g": 8,
+          "carbohydrate_g": 104.5,
+          "sugar_g": 97.5,
+          "fiber_g": 7,
+          "salt_g": 7.3
+        }
+      }
+    ],
+    "memo": "写真なし。本人申告「昼 セブンプレミアム 特盛り濃厚G系まぜそば」。栄養成分は商品表示値（738kcal、たんぱく質33.0g、脂質22.6g、炭水化物104.5g、食塩相当量7.3g）を検索で確認。飽和脂肪酸と食物繊維は表示未確認のため推定。糖質＝炭水化物−食物繊維。時刻は過去の昼食で最多の12:30。",
+    "tags": [
+      "コンビニ"
+    ],
+    "estimated": true,
+    "schemaVersion": 1
   }
 ]
